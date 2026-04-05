@@ -1,0 +1,30 @@
+<RCC>
+    <qresource prefix="/ServiceHall">
+        <file>resource/BackgroundPicture/SanYueQi.jpg</file>
+        <file>resource/BackgroundPicture/ShuiShen.png</file>
+        <file>resource/BackgroundPicture/sky.png</file>
+        <file>resource/BackgroundPicture/StarNight.jpg</file>
+        <file>resource/BackgroundPicture/StarNight2.png</file>
+        <file>resource/BackgroundPicture/Stratosphere.png</file>
+        <file>resource/BrandIcon/NewsIcon.jpg</file>
+        <file>resource/BrandIcon/PlaneIcon.jpg</file>
+        <file>resource/BrandIcon/sense.jpg</file>
+        <file>resource/Decoration/FlyingPlane.png</file>
+        <file>resource/HeadPotrait/486.png</file>
+        <file>resource/HeadPotrait/Amiya.png</file>
+        <file>resource/HeadPotrait/GangYu.png</file>
+        <file>resource/HeadPotrait/GuRa.png</file>
+        <file>resource/HeadPotrait/KeBi.png</file>
+        <file>resource/HeadPotrait/TeLeiXiYa.png</file>
+        <file>resource/HeadPotrait/YeShouXianBei.png</file>
+        <file>resource/PayQRcode/QRcode.png</file>
+        <file>resource/Publicity/ArkNight.png</file>
+        <file>resource/Publicity/RabbitRush.png</file>
+        <file>resource/Publicity/SaiMaNiang.jpg</file>
+        <file>resource/Publicity/Dream.png</file>
+        <file>resource/Publicity/Dusk.png</file>
+        <file>resource/Publicity/FuNingNa.jpg</file>
+        <file>resource/Publicity/GuDuYaoGun.png</file>
+        <file>resource/Publicity/GuDuYaoGun2.jpg</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>TicketInfoFillingWindow</class>
+ <widget class="QMainWindow" name="TicketInfoFillingWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>662</width>
+    <height>695</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>437</width>
+    <height>493</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>170</y>
+      <width>131</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{background-color:rgba(0, 0, 0, 150);color:white;font-size:25px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>乘机人姓名</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>230</y>
+      <width>191</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{background-color:rgba(0, 0, 0, 150);color:white;font-size:25px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>乘机人身份证号</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>280</y>
+      <width>141</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{background-color:rgba(0, 0, 0, 150);color:white;font-size:25px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>乘机人生日</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>330</y>
+      <width>141</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{background-color:rgba(0, 0, 0, 150);color:white;font-size:25px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>乘机人类型</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>130</x>
+      <y>380</y>
+      <width>101</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{background-color:rgba(0, 0, 0, 150);color:white;font-size:25px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>联系电话</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_6">
+    <property name="geometry">
+     <rect>
+      <x>120</x>
+      <y>430</y>
+      <width>111</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{background-color:rgba(0, 0, 0, 150);color:white;font-size:25px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>邮箱地址</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_7">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>480</y>
+      <width>121</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{background-color:rgba(0, 0, 0, 150);color:white;font-size:25px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>机舱类型</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="nameEdit">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>170</y>
+      <width>301</width>
+      <height>31</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="idEdit">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>230</y>
+      <width>301</width>
+      <height>31</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="birthdayEdit">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>279</y>
+      <width>221</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="telephonEdit">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>379</y>
+      <width>301</width>
+      <height>31</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="emailEdit">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>429</y>
+      <width>301</width>
+      <height>31</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="childButton">
+    <property name="geometry">
+     <rect>
+      <x>270</x>
+      <y>330</y>
+      <width>72</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton{background-color:rgba(0, 0, 0, 150);color:white;font-size:20px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>儿童</string>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">passengerTypeGroup</string>
+    </attribute>
+   </widget>
+   <widget class="QRadioButton" name="adultButton">
+    <property name="geometry">
+     <rect>
+      <x>350</x>
+      <y>329</y>
+      <width>72</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton{background-color:rgba(0, 0, 0, 150);color:white;font-size:20px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>成人</string>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">passengerTypeGroup</string>
+    </attribute>
+   </widget>
+   <widget class="QRadioButton" name="oldButton">
+    <property name="geometry">
+     <rect>
+      <x>430</x>
+      <y>330</y>
+      <width>81</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton{background-color:rgba(0, 0, 0, 150);color:white;font-size:20px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>老人</string>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">passengerTypeGroup</string>
+    </attribute>
+   </widget>
+   <widget class="QRadioButton" name="economicButton">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>480</y>
+      <width>91</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton{background-color:rgba(0, 0, 0, 150);color:white;font-size:20px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>经济舱</string>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">cabinTypeGroup</string>
+    </attribute>
+   </widget>
+   <widget class="QRadioButton" name="businessButton">
+    <property name="geometry">
+     <rect>
+      <x>390</x>
+      <y>480</y>
+      <width>91</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton{background-color:rgba(0, 0, 0, 150);color:white;font-size:20px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>商务舱</string>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">cabinTypeGroup</string>
+    </attribute>
+   </widget>
+   <widget class="QPushButton" name="payButton">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>600</y>
+      <width>91</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{font-size:20px;font-weight:bold;background-color:rgba(85, 255, 255, 150);color:rgb(223, 223, 223);border-radius:5px}
+QPushButton:hover{font-size:22px;font-weight:bold;background-color:rgba(85, 255, 255, 230);color:rgb(255, 255, 255);border-radius:5px}</string>
+    </property>
+    <property name="text">
+     <string>生成订单</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="promptlabel">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>540</y>
+      <width>441</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{background-color:rgba(0, 0, 0, 150);color:red;font-size:20px;font-weight:bold;text-align:center}</string>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="flightEdit">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>60</y>
+      <width>301</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_8">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>60</y>
+      <width>141</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{background-color:rgba(0, 0, 0, 150);color:white;font-size:25px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>所选航班ID</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_9">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>120</y>
+      <width>81</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{background-color:rgba(0, 0, 0, 150);color:white;font-size:25px;font-weight:bold}</string>
+    </property>
+    <property name="text">
+     <string>航班号</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="codeEdit">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>120</y>
+      <width>301</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QCalendarWidget" name="calendarWidget">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>320</y>
+      <width>321</width>
+      <height>201</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="calendarButton">
+    <property name="geometry">
+     <rect>
+      <x>520</x>
+      <y>280</y>
+      <width>31</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>...</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>480</x>
+      <y>280</y>
+      <width>31</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>×</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lab_BackgroundPicture">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>-2</y>
+      <width>661</width>
+      <height>701</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="Resource.qrc">:/ServiceHall/resource/BackgroundPicture/StarNight2.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <zorder>lab_BackgroundPicture</zorder>
+   <zorder>label</zorder>
+   <zorder>label_2</zorder>
+   <zorder>label_3</zorder>
+   <zorder>label_4</zorder>
+   <zorder>label_5</zorder>
+   <zorder>label_6</zorder>
+   <zorder>label_7</zorder>
+   <zorder>nameEdit</zorder>
+   <zorder>idEdit</zorder>
+   <zorder>birthdayEdit</zorder>
+   <zorder>telephonEdit</zorder>
+   <zorder>emailEdit</zorder>
+   <zorder>childButton</zorder>
+   <zorder>adultButton</zorder>
+   <zorder>oldButton</zorder>
+   <zorder>economicButton</zorder>
+   <zorder>businessButton</zorder>
+   <zorder>payButton</zorder>
+   <zorder>promptlabel</zorder>
+   <zorder>flightEdit</zorder>
+   <zorder>label_8</zorder>
+   <zorder>label_9</zorder>
+   <zorder>codeEdit</zorder>
+   <zorder>calendarWidget</zorder>
+   <zorder>calendarButton</zorder>
+   <zorder>pushButton</zorder>
+  </widget>
+ </widget>
+ <resources>
+  <include location="Resource.qrc"/>
+ </resources>
+ <connections/>
+ <buttongroups>
+  <buttongroup name="cabinTypeGroup"/>
+  <buttongroup name="passengerTypeGroup"/>
+ </buttongroups>
+</ui>
